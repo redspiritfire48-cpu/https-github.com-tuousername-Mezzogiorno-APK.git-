@@ -1,0 +1,36 @@
+🚀 GUIDA RAPIDA - BUILD APK ONLINE
+==========================================
+
+HAI GIÀ APERTO:
+✅ Browser: https://buildozer-online.herokuapp.com
+✅ Cartella: C:\Users\angelo\OneDrive\Documenti\Mezzogiorno_Master\Android
+
+PASSI PER COMPILARE L'APK:
+==========================================
+
+1. NEL BROWSER:
+   - Cerca il pulsante "Choose Files" o "Upload"
+   - Oppure trascina i file direttamente
+
+2. CARICA QUESTI 2 FILE:
+   📄 main_kivy.py
+   📄 buildozer.spec
+
+3. CLICCA "BUILD" o "COMPILE"
+
+4. ASPETTA 5-10 MINUTI
+   (Vedrai una barra di progresso o log di compilazione)
+
+5. SCARICA L'APK
+   Apparirà un link di download tipo:
+   "Download APK" o "mezzogiorno-debug.apk"
+
+==========================================
+
+L'APK sarà nella cartella Download e potrai installarlo 
+su qualsiasi dispositivo Android!
+
+NOTA: Se il sito buildozer-online.herokuapp.com non funziona,
+prova questi alternativi:
+- https://replit.com (crea un Repl Python)
+- https://colab.research.google.com (usa notebook)
